@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juliart - Gráfica 100% Online</title>
+    <!-- Fontes e Ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/style.css">
+
+
+    </head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="container">
+            <a href="#" class="logo">Juli<span>art</span></a>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#orcamento">Orçamento</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SEÇÃO HERO -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Sua marca com excelente impressão na <span>Juliart</span>.</h1>
+                <p>Materiais gráficos corporativos, promocionais e identidades visuais exclusivas. Atendimento rápido e prático 100% online.</p>
+                <a href="#orcamento" class="btn btn-rosa">Fazer Pedido Online</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO SERVIÇOS -->
+    <section id="servicos" class="servicos">
+        <div class="container">
+            <h2 class="titulo-secao">Nossos <span>Serviços</span></h2>
+            <div class="grid-servicos">
+                <div class="card-servico">
+                    <h3>Papelaria Corporativa</h3>
+                    <p>Cartões de visita premium, papéis timbrados, pastas profissionais e envelopes que geram credibilidade.</p>
+                </div>
+                <div class="card-servico">
+                    <h3>Promocional</h3>
+                    <p>Panfletos, flyers, folders e cartazes com acabamento impecável para destacar suas campanhas.</p>
+                </div>
+                <div class="card-servico">
+                    <h3>Comunicação Visual</h3>
+                    <p>Banners, faixas e adesivos sob medida para sinalização comercial ou eventos.</p>
+                </div>
+                <div class="card-servico">
+                    <h3>Impressão de fotos com qualidade</h3>
+                    <p>Impressões de alta qualidade para suas fotos, seja para uso pessoal ou profissional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO ORÇAMENTO -->
+    <section id="orcamento" class="orcamento">
+        <div class="container">
+            <h2 class="titulo-secao">Orçamento <span>Instantâneo</span></h2>
+            <div class="box-orcamento">
+                <form id="formOrcamento">
+                    <div class="form-group">
+                        <label for="nome">Seu Nome</label>
+                        <input type="text" id="nome" class="form-control" placeholder="Ex: Ana Silva" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="produto">O que você precisa?</label>
+                        <select id="produto" class="form-control" required>
+                            <option value="" disabled selected>Selecione um produto</option>
+                            <option value="Cartões de Visita">Cartões de Visita</option>
+                            <option value="Panfletos / Flyers">Panfletos / Flyers</option>
+                            <option value="Banners / Adesivos">Banners / Adesivos</option>
+                            <option value="Logotipo / Identidade Visual">Logotipo / Identidade Visual</option>
+                            <option value="Impressão de Fotos">Impressão de Fotos</option>
+                            <option value="crachas">Crachás</option>
+                            <option value="Outro Material">Outro Material (Descrever abaixo)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="detalhes">Quantidade e Detalhes do Pedido</label>
+                        <textarea id="detalhes" class="form-control" placeholder="Ex: 500 unidades, papel couchê 300g, verniz localizado. Tenho a arte pronta." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-rosa" style="width: 100%;">Enviar via WhatsApp</button>
+                    <p class="obs-envio">O envio da arte final e arquivos pesados será combinado diretamente na conversa.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Juliart - Gráfica Online. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    </body>
+
+    <script src="JS/script.js"></script>
+</html>

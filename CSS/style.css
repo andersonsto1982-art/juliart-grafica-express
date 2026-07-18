@@ -1,0 +1,283 @@
+/* ==========================================================================
+           1. VARIÁVEIS DE CORES E RESET
+           ========================================================================== */
+        :root {
+            --preto-fundo: #0a0a0c;
+            --preto-card: #121216;
+            --rosa-destaque: #ff4a9a;
+            --rosa-hover: #e03580;
+            --azul-escuro: #0f1c3f;
+            --azul-borda: #1d2d5a;
+            --texto-claro: #f3f4f6;
+            --texto-mutado: #9ca3af;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--preto-fundo);
+            color: var(--texto-claro);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        /* ==========================================================================
+           2. COMPONENTES REUTILIZÁVEIS
+           ========================================================================== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            text-align: center;
+        }
+
+        .btn-rosa {
+            background-color: var(--rosa-destaque);
+            color: white;
+            box-shadow: 0 4px 15px rgba(255, 74, 154, 0.3);
+        }
+
+        .btn-rosa:hover {
+            background-color: var(--rosa-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 74, 154, 0.5);
+        }
+
+        .titulo-secao {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        .titulo-secao span {
+            color: var(--rosa-destaque);
+        }
+
+        /* ==========================================================================
+           3. CABEÇALHO (HEADER)
+           ========================================================================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(10, 10, 12, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--azul-borda);
+            z-index: 1000;
+            padding: 20px 0;
+            transition: padding 0.3s ease;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--rosa-destaque);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--texto-claro);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--rosa-destaque);
+        }
+
+        /* ==========================================================================
+           4. SEÇÃO HERO
+           ========================================================================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            background: radial-gradient(circle at 80% 20%, var(--azul-escuro) 0%, var(--preto-fundo) 50%);
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 650px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero h1 span {
+            color: var(--rosa-destaque);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--texto-mutado);
+            margin-bottom: 35px;
+        }
+
+        /* ==========================================================================
+           5. SEÇÃO SERVIÇOS
+           ========================================================================== */
+        .servicos {
+            padding: 100px 0;
+            background-color: var(--preto-fundo);
+        }
+
+        .grid-servicos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card-servico {
+            background-color: var(--preto-card);
+            border: 1px solid var(--azul-borda);
+            padding: 40px 30px;
+            border-radius: 16px;
+            transition: all 0.3s ease;
+        }
+
+        .card-servico:hover {
+            transform: translateY(-5px);
+            border-color: var(--rosa-destaque);
+            box-shadow: 0 10px 30px rgba(255, 74, 154, 0.1);
+        }
+
+        .card-servico h3 {
+            font-size: 1.4rem;
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .card-servico p {
+            color: var(--texto-mutado);
+            font-size: 0.95rem;
+        }
+
+        /* ==========================================================================
+           6. SEÇÃO ORÇAMENTO (FORMULÁRIO INTELIGENTE)
+           ========================================================================== */
+        .orcamento {
+            padding: 100px 0;
+            background: linear-gradient(180deg, var(--preto-fundo) 0%, var(--azul-escuro) 100%);
+        }
+
+        .box-orcamento {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: var(--preto-card);
+            border: 1px solid var(--azul-borda);
+            padding: 40px;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--texto-claro);
+            font-size: 0.95rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 20px;
+            background-color: rgba(10, 10, 12, 0.8);
+            border: 1px solid var(--azul-borda);
+            border-radius: 8px;
+            color: white;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--rosa-destaque);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .obs-envio {
+            font-size: 0.85rem;
+            color: var(--texto-mutado);
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        /* ==========================================================================
+           7. RODAPÉ (FOOTER)
+           ========================================================================== */
+        footer {
+            background-color: #050507;
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid var(--azul-borda);
+            color: var(--texto-mutado);
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================================================
+           8. RESPONSIVIDADE
+           ========================================================================== */
+        @media (max-width: 968px) {
+            .hero h1 { font-size: 2.8rem; }
+        }
+
+        @media (max-width: 768px) {
+            header { padding: 15px 0; }
+            nav ul { display: none; } /* Pode ser expandido para um menu hamburguer no futuro */
+            .hero h1 { font-size: 2.3rem; }
+            .titulo-secao { font-size: 2rem; }
+            .box-orcamento { padding: 25px; }
+        }
